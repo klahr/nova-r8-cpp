@@ -1,0 +1,26 @@
+cmake_minimum_required (VERSION 3.15)
+project (r6-cpp
+	VERSION
+		0.1.0
+	DESCRIPTION
+		"r6 C++ Bindings"
+	LANGUAGES
+		CXX
+)
+
+add_library(${PROJECT_NAME} STATIC
+	src/game.cc
+)
+set_target_properties(${PROJECT_NAME} PROPERTIES
+	ARCHIVE_OUTPUT_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}/lib
+)
+
+include_directories(
+	include
+)
+
+install(DIRECTORY include/r6-cpp/ DESTINATION ${CMAKE_INSTALL_PREFIX}/include/r6-cpp FILES_MATCHING PATTERN "*.h")
+install(TARGETS ${PROJECT_NAME} LIBRARY DESTINATION ${CMAKE_INSTALL_PREFIX}/lib PUBLIC_HEADER DESTINATION ${CMAKE_INSTALL_PREFIX}/include)
+
+add_custom_target(uninstall COMMAND rm -rf ${CMAKE_INSTALL_PREFIX}/include/r6-cpp; rm -rf ${CMAKE_INSTALL_PREFIX}/lib/libr6-cpp*)
+
