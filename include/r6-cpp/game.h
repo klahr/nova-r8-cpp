@@ -3,6 +3,8 @@
 #ifndef __R6_CPP_GAME_H__
 #define __R6_CPP_GAME_H__
 
+struct game;
+
 namespace r6 {
 	class Game
 	{
@@ -10,13 +12,11 @@ namespace r6 {
 		Game();
 		~Game();
 
-		void test();
-		void test_print(const char* str);
+		bool run();
 
 	private:
-		struct r6_game* mGame;
+		struct game* mGame;
 	};
 }
 
 #endif
-
