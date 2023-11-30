@@ -10,6 +10,9 @@ namespace r6 {
 		Game();
 		~Game();
 
+		void test();
+		void test_print(const char* str);
+
 	private:
 		struct r6_game* mGame;
 	};
