@@ -3,7 +3,8 @@
 #ifndef __R6_CPP_GAME_H__
 #define __R6_CPP_GAME_H__
 
-struct game;
+#include <r6-cpp/actor.h>
+#include <r6-cpp/frame_data.h>
 
 namespace r6 {
 	class Game
@@ -13,9 +14,17 @@ namespace r6 {
 		~Game();
 
 		bool run();
+		bool loadResources(const char* filename);
+		void setActiveScene(const char* id);
+		Actor getActor(const char* id);
+		bool isKeyPressed(int key);
+		const FrameData& getFrameData() const {
+			return mFrameData;
+		}
 
 	private:
-		struct game* mGame;
+		struct GameImpl* mPimpl;
+		FrameData mFrameData;
 	};
 }
 

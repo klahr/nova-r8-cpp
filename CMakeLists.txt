@@ -1,14 +1,15 @@
 cmake_minimum_required (VERSION 3.15)
 project (r6-cpp
 	VERSION
-		0.1.0
+	0.1.0
 	DESCRIPTION
-		"r6 C++ Bindings"
+	"r6 C++ Bindings"
 	LANGUAGES
-		CXX
+	CXX
 )
 
 add_library(${PROJECT_NAME} STATIC
+	src/actor.cc
 	src/game.cc
 )
 set_target_properties(${PROJECT_NAME} PROPERTIES
