@@ -8,10 +8,11 @@ project (r6-cpp
 	CXX
 )
 
-add_library(${PROJECT_NAME} STATIC
+add_library(${PROJECT_NAME} SHARED
 	src/actor.cc
 	src/game.cc
 )
+target_link_libraries(${PROJECT_NAME} PRIVATE -lr6)
 set_target_properties(${PROJECT_NAME} PROPERTIES
 	ARCHIVE_OUTPUT_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}/lib
 )
