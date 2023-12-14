@@ -1,0 +1,25 @@
+image: archlinux
+packages:
+  - clang
+  - cmake
+  - glew
+  - jansson
+  - sdl2
+sources:
+  - https://git.sr.ht/~klahr/r6
+  - https://git.sr.ht/~klahr/r6-cpp
+tasks:
+  - build_r6: |
+      mkdir -p r6/build
+      cd r6/build
+      cmake ..
+      make
+      sudo make install
+      cd -
+  - build_r6-cpp: |
+      mkdir -p r6-cpp/build
+      cd r6-cpp/build
+      cmake ..
+      make
+      sudo make install
+      cd -
