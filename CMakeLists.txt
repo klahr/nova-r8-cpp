@@ -9,7 +9,7 @@ project (r6-cpp
 )
 
 add_library(${PROJECT_NAME} SHARED
-	src/actor.cc
+	src/actor_ptr.cc
 	src/game.cc
 )
 target_link_libraries(${PROJECT_NAME} PRIVATE -lr6)

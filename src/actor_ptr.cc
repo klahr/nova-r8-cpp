@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: GPL-3.0-only */
 
-#include <r6-cpp/actor.h>
+#include <r6-cpp/actor_ptr.h>
 #include <r6/actor.h>
 #include <cstdlib>
 
@@ -22,25 +22,25 @@ namespace r6 {
 		bool mShared;
 	};
 
-	Actor::Actor()
+	ActorPtr::ActorPtr()
 		: mPimpl(new ActorImpl(false))
 	{
 		mPimpl->mActor = (actor_t*)malloc(sizeof(actor_t));
 	}
 
-	Actor::~Actor() {
+	ActorPtr::~ActorPtr() {
 		delete mPimpl;
 	}
 
-	Actor::operator bool() const {
+	bool ActorPtr::isNull() const {
 		return mPimpl->mActor != nullptr;
 	}
 
-	void Actor::translate(float x, float y) {
+	void ActorPtr::translate(float x, float y) {
 		Actor_Translate(mPimpl->mActor, x, y);
 	}
 
-	Actor::Actor(void* data)
+	ActorPtr::ActorPtr(void* data)
 		: mPimpl(new ActorImpl(true))
 	{
 		mPimpl->mActor = (actor_t*)data;

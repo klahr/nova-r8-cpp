@@ -8,18 +8,18 @@ namespace r6 {
 	class GameImpl {
 	public:
 		GameImpl() {
-			mGame = (game_t*)malloc(sizeof(game_t));
+			mGame = new game_t;
 		}
 		~GameImpl() {
-			free(mGame);
+			delete mGame;
 		}
 
 		game_t* mGame;
 	};
 
-	Game::Game() {
+	Game::Game(int width, int height) {
 		mPimpl = new GameImpl();
-		Game_Init(mPimpl->mGame);
+		Game_Init(mPimpl->mGame, width, height);
 	}
 
 	Game::~Game() {
@@ -41,9 +41,9 @@ namespace r6 {
 		Game_SetActiveScene(mPimpl->mGame, id);
 	}
 
-	Actor Game::getActor(const char* id) {
+	ActorPtr Game::getActor(const char* id) {
 		actor_t* actor = Game_GetActor(mPimpl->mGame, id);
-		return Actor(actor);
+		return ActorPtr(actor);
 	}
 
 	bool Game::isKeyPressed(int key) {
