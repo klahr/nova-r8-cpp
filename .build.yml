@@ -4,6 +4,7 @@ packages:
   - cmake
   - glew
   - jansson
+  - openal
   - sdl2
 sources:
   - https://git.sr.ht/~klahr/r6
