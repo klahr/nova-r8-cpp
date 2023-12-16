@@ -17,9 +17,9 @@ namespace r6 {
 		game_t* mGame;
 	};
 
-	Game::Game(int width, int height) {
+	Game::Game() {
 		mPimpl = new GameImpl();
-		Game_Init(mPimpl->mGame, width, height);
+		Game_Init(mPimpl->mGame);
 	}
 
 	Game::~Game() {
