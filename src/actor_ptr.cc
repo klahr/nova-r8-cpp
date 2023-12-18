@@ -45,8 +45,8 @@ namespace r6 {
 		return Vec2(p.x, p.y);
 	}
 
-	void ActorPtr::setPosition(const Vec2& p) {
-		Actor_SetPosition(mPimpl->mActor, p.x, p.y);
+	void ActorPtr::setPosition(float x, float y) {
+		Actor_SetPosition(mPimpl->mActor, x, y);
 	}
 
 	Vec2 ActorPtr::getSize() {

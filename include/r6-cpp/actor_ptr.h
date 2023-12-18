@@ -18,7 +18,7 @@ namespace r6 {
 
 		void translate(float x, float y);
 		Vec2 getPosition();
-		void setPosition(const Vec2& p);
+		void setPosition(float x, float y);
 		Vec2 getSize();
 
 	private:
