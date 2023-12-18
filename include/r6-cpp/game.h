@@ -10,7 +10,7 @@ namespace r6 {
 	class Game
 	{
 	public:
-		Game(int width, int height);
+		Game();
 		~Game();
 
 		bool run();
@@ -23,7 +23,6 @@ namespace r6 {
 		}
 
 	private:
-		struct GameImpl* mPimpl;
 		FrameData mFrameData;
 	};
 }

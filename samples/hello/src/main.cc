@@ -4,11 +4,11 @@ using namespace r6;
 int main() {
 	Game game;
 
-	game.loadResources("assets/resources.data");
-	game.setActiveScene("PongScene");
+	//game.loadResources("assets/resources.data");
+	//game.setActiveScene("PongScene");
 
 	while (game.run()) {
-		Actor b = game.getActor("BallActor");
+		/*ActorPtr b = game.getActor("BallActor");
 		if (b) {
 			if (game.isKeyPressed('d')) {
 				b.translate(game.getFrameData().dt * 100.0f, 0);
@@ -22,7 +22,7 @@ int main() {
 			if (game.isKeyPressed('w')) {
 				b.translate(0, game.getFrameData().dt * -100.0f);
 			}
-		}
+		}*/
 	}
 
 	return 0;

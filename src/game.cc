@@ -5,31 +5,17 @@
 #include <cstdlib>
 
 namespace r6 {
-	class GameImpl {
-	public:
-		GameImpl() {
-			mGame = new game_t;
-		}
-		~GameImpl() {
-			delete mGame;
-		}
-
-		game_t* mGame;
-	};
-
-	Game::Game(int width, int height) {
-		mPimpl = new GameImpl();
-		Game_Init(mPimpl->mGame, width, height);
+	Game::Game() {
+		Game_Init();
 	}
 
 	Game::~Game() {
-		Game_Shutdown(mPimpl->mGame);
-		delete mPimpl;
+		Game_Shutdown();
 	}
 
 	bool Game::run() {
-		bool running = Game_Run(mPimpl->mGame) != 0;
-		mFrameData.dt = mPimpl->mGame->frame_data.dt;
+		bool running = Game_Run() != 0;
+		mFrameData.dt = Game_GetFrameData().dt;
 		return running;
 	}
 
@@ -38,11 +24,11 @@ namespace r6 {
 	}
 
 	void Game::setActiveScene(const char* id) {
-		Game_SetActiveScene(mPimpl->mGame, id);
+		Game_SetActiveScene(id);
 	}
 
 	ActorPtr Game::getActor(const char* id) {
-		actor_t* actor = Game_GetActor(mPimpl->mGame, id);
+		actor_t* actor = Game_GetActor(id);
 		return ActorPtr(actor);
 	}
 
