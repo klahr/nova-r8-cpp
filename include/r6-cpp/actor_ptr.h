@@ -4,6 +4,7 @@
 #define R6_CPP_ACTOR_H
 
 #include <r6-cpp/ptr.h>
+#include <r6-cpp/vec2.h>
 
 namespace r6 {
 	class ActorPtr
@@ -16,6 +17,9 @@ namespace r6 {
 		bool isNull() const;
 
 		void translate(float x, float y);
+		Vec2 getPosition();
+		void setPosition(const Vec2& p);
+		Vec2 getSize();
 
 	private:
 		ActorPtr(void* data);

@@ -11,6 +11,7 @@ project (r6-cpp
 add_library(${PROJECT_NAME} SHARED
 	src/actor_ptr.cc
 	src/game.cc
+	src/vec2.cc
 )
 target_link_libraries(${PROJECT_NAME} PRIVATE -lr6)
 set_target_properties(${PROJECT_NAME} PROPERTIES

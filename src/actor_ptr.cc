@@ -40,6 +40,19 @@ namespace r6 {
 		Actor_Translate(mPimpl->mActor, x, y);
 	}
 
+	Vec2 ActorPtr::getPosition() {
+		vec2_t p = Actor_GetPosition(mPimpl->mActor);
+		return Vec2(p.x, p.y);
+	}
+
+	void ActorPtr::setPosition(const Vec2& p) {
+		Actor_SetPosition(mPimpl->mActor, p.x, p.y);
+	}
+
+	Vec2 ActorPtr::getSize() {
+		return Vec2(mPimpl->mActor->size.x, mPimpl->mActor->size.y);
+	}
+
 	ActorPtr::ActorPtr(void* data)
 		: mPimpl(new ActorImpl(true))
 	{

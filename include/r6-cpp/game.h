@@ -5,6 +5,7 @@
 
 #include <r6-cpp/actor_ptr.h>
 #include <r6-cpp/frame_data.h>
+#include <r6-cpp/vec2.h>
 
 namespace r6 {
 	class Game
@@ -14,13 +15,12 @@ namespace r6 {
 		~Game();
 
 		bool run();
-		bool loadResources(const char* filename);
-		void setActiveScene(const char* id);
-		ActorPtr getActor(const char* id);
+		bool loadResources(const char *filename);
+		void setActiveScene(const char *id);
+		ActorPtr getActor(const char *id);
 		bool isKeyPressed(int key);
-		const FrameData& getFrameData() const {
-			return mFrameData;
-		}
+		const FrameData &getFrameData() const { return mFrameData; }
+		Vec2 getVirtualWindowSize();
 
 	private:
 		FrameData mFrameData;

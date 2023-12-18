@@ -35,4 +35,9 @@ namespace r6 {
 	bool Game::isKeyPressed(int key) {
 		return Game_IsKeyPressed(key) != 0;
 	}
+
+	Vec2 Game::getVirtualWindowSize() {
+		vec2_t r = Game_GetVirtualWindowSize();
+		return Vec2(r.x, r.y);
+	}
 }
