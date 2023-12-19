@@ -4,7 +4,6 @@
 #define R6_CPP_GAME_H
 
 #include <r6-cpp/actor_ptr.h>
-#include <r6-cpp/frame_data.h>
 #include <r6-cpp/vec2.h>
 
 namespace r6 {
@@ -19,11 +18,8 @@ namespace r6 {
 		void setActiveScene(const char *id);
 		ActorPtr getActor(const char *id);
 		bool isKeyPressed(int key);
-		const FrameData &getFrameData() const { return mFrameData; }
+		float getFrameDeltaTime();
 		Vec2 getVirtualWindowSize();
-
-	private:
-		FrameData mFrameData;
 	};
 }
 

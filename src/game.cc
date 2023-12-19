@@ -15,7 +15,6 @@ namespace r6 {
 
 	bool Game::run() {
 		bool running = Game_Run() != 0;
-		mFrameData.dt = Game_GetFrameData().dt;
 		return running;
 	}
 
@@ -34,6 +33,10 @@ namespace r6 {
 
 	bool Game::isKeyPressed(int key) {
 		return Game_IsKeyPressed(key) != 0;
+	}
+
+	float Game::getFrameDeltaTime() {
+		return Game_FrameDeltaTime();
 	}
 
 	Vec2 Game::getVirtualWindowSize() {
