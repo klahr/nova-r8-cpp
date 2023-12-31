@@ -7,19 +7,19 @@ packages:
   - openal
   - sdl2
 sources:
-  - https://git.sr.ht/~klahr/r6
-  - https://git.sr.ht/~klahr/r6-cpp
+  - https://git.sr.ht/~klahr/nova-r8
+  - https://git.sr.ht/~klahr/nova-r8-cpp
 tasks:
-  - build_r6: |
-      mkdir -p r6/build
-      cd r6/build
+  - build_nova-r8: |
+      mkdir -p nova-r8/build
+      cd nova-r8/build
       cmake ..
       make
       sudo make install
       cd -
-  - build_r6-cpp: |
-      mkdir -p r6-cpp/build
-      cd r6-cpp/build
+  - build_nova-r8-cpp: |
+      mkdir -p nova-r8-cpp/build
+      cd nova-r8-cpp/build
       cmake ..
       make
       sudo make install
