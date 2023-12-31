@@ -1,10 +1,10 @@
 /* SPDX-License-Identifier: GPL-3.0-only */
 
-#include <r6-cpp/game.h>
-#include <r6/game.h>
+#include <nova-cpp/game.h>
+#include <nova/game.h>
 #include <cstdlib>
 
-namespace r6 {
+namespace nova {
 	Game::Game() {
 		Game_Init();
 	}

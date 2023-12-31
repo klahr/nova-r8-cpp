@@ -1,9 +1,9 @@
 /* SPDX-License-Identifier: GPL-3.0-only */
 
-#include <r6-cpp/vec2.h>
+#include <nova-cpp/vec2.h>
 #include <cmath>
 
-namespace r6 {
+namespace nova {
 	float Vec2::length() const {
 		return sqrt(squaredLength());
 	}

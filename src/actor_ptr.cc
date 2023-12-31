@@ -1,10 +1,10 @@
 /* SPDX-License-Identifier: GPL-3.0-only */
 
-#include <r6-cpp/actor_ptr.h>
-#include <r6/actor.h>
+#include <nova-cpp/actor_ptr.h>
+#include <nova/actor.h>
 #include <cstdlib>
 
-namespace r6 {
+namespace nova {
 	class ActorImpl {
 	public:
 		explicit ActorImpl(bool shared)

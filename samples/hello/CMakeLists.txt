@@ -8,9 +8,9 @@ project (hello
 	CXX
 )
 
-file(GLOB r6_src_files ${CMAKE_CURRENT_SOURCE_DIR}/../../src/*.*)
-foreach (r6_src_file ${r6_src_files})
-	list(APPEND src_files ${r6_src_file})
+file(GLOB nova_src_files ${CMAKE_CURRENT_SOURCE_DIR}/../../src/*.*)
+foreach (nova_src_file ${nova_src_files})
+	list(APPEND src_files ${nova_src_file})
 endforeach ()
 
 add_executable(${PROJECT_NAME}
@@ -18,11 +18,11 @@ add_executable(${PROJECT_NAME}
 	${src_files}
 )
 
-find_library(R6_LIBRARY NAMES r6 PATHS /usr/local/lib)
-if(R6_LIBRARY)
-	target_link_libraries(${PROJECT_NAME} PRIVATE ${R6_LIBRARY})
+find_library(NOVA_R8_LIBRARY NAMES nova-r8 PATHS /usr/local/lib)
+if(NOVA_R8_LIBRARY)
+	target_link_libraries(${PROJECT_NAME} PRIVATE ${NOVA_R8_LIBRARY})
 else()
-	target_link_libraries(${PROJECT_NAME} PRIVATE -lr6)
+	target_link_libraries(${PROJECT_NAME} PRIVATE -lnova-r8)
 endif()
 target_include_directories(${PROJECT_NAME} PUBLIC "../../include")
 

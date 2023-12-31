@@ -1,10 +1,10 @@
-#include <r6-cpp/game.h>
-using namespace r6;
+#include <nova-cpp/game.h>
+using namespace nova;
 
 int main() {
 	Game game;
 
-	//game.loadResources("assets/resources.data");
+	game.loadResources("assets/resources.data");
 	//game.setActiveScene("PongScene");
 
 	while (game.run()) {

@@ -1,2 +1,1 @@
-# r6
-Simple Game Engine
+# Nova r8 C++ Bindings

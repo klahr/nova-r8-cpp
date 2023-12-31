@@ -1,12 +1,12 @@
 /* SPDX-License-Identifier: GPL-3.0-only */
 
-#ifndef R6_CPP_GAME_H
-#define R6_CPP_GAME_H
+#ifndef NOVA_CPP_GAME_H
+#define NOVA_CPP_GAME_H
 
-#include <r6-cpp/actor_ptr.h>
-#include <r6-cpp/vec2.h>
+#include <nova-cpp/actor_ptr.h>
+#include <nova-cpp/vec2.h>
 
-namespace r6 {
+namespace nova {
 	class Game
 	{
 	public:

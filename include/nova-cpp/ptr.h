@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: GPL-3.0-only */
 
-namespace r6 {
+namespace nova {
 	class Ptr
 	{
 	public:

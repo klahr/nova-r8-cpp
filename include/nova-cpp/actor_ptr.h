@@ -1,12 +1,12 @@
 /* SPDX-License-Identifier: GPL-3.0-only */
 
-#ifndef R6_CPP_ACTOR_H
-#define R6_CPP_ACTOR_H
+#ifndef NOVA_CPP_ACTOR_H
+#define NOVA_CPP_ACTOR_H
 
-#include <r6-cpp/ptr.h>
-#include <r6-cpp/vec2.h>
+#include <nova-cpp/ptr.h>
+#include <nova-cpp/vec2.h>
 
-namespace r6 {
+namespace nova {
 	class ActorPtr
 		: public Ptr
 	{

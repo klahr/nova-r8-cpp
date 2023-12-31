@@ -1,9 +1,9 @@
 /* SPDX-License-Identifier: GPL-3.0-only */
 
-#ifndef R6_CPP_VEC2
-#define R6_CPP_VEC2
+#ifndef NOVA_CPP_VEC2
+#define NOVA_CPP_VEC2
 
-namespace r6 {
+namespace nova {
 	class Vec2
 	{
 	public:
