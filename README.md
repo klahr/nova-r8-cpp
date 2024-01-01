@@ -52,13 +52,22 @@ int main() {
 	return 0;
 }
 ```
+#### Build:
+```bash
+$ clang++ -o my-game -lnova-r8-cpp main.cc
+```
+#### Run:
+```bash
+$ ./my-game
+```
+
 
 ## References
 Refer to the [Nova r8][nova-r8] project for comprehensive references.
-### Types
-#### `class nova::Game`
-#### `class nova::Actor`
-#### `class nova::Vec2`
+### Classes
+#### `nova::Game`
+#### `nova::Actor`
+#### `nova::Vec2`
 
 ## Maintainers
 [~klahr](https://sr.ht/~klahr)
