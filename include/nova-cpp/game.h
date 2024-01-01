@@ -3,7 +3,7 @@
 #ifndef NOVA_CPP_GAME_H
 #define NOVA_CPP_GAME_H
 
-#include <nova-cpp/actor_ptr.h>
+#include <nova-cpp/actor.h>
 #include <nova-cpp/vec2.h>
 
 namespace nova {
@@ -16,7 +16,7 @@ namespace nova {
 		bool run();
 		bool loadResources(const char *filename);
 		void setActiveScene(const char *id);
-		ActorPtr getActor(const char *id);
+		Actor* getActor(const char *id);
 		bool isKeyPressed(int key);
 		float getFrameDeltaTime();
 		Vec2 getVirtualWindowSize();

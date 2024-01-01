@@ -11,7 +11,7 @@ project (nova-r8-cpp
 set(CMAKE_INSTALL_PREFIX /usr CACHE PATH "Install path prefix." FORCE)
 
 add_library(${PROJECT_NAME} SHARED
-	src/actor_ptr.cc
+	src/actor.cc
 	src/game.cc
 	src/vec2.cc
 )

@@ -3,6 +3,7 @@
 #include <nova-cpp/game.h>
 #include <nova/game.h>
 #include <cstdlib>
+#include <list>
 
 namespace nova {
 	Game::Game() {
@@ -26,9 +27,15 @@ namespace nova {
 		Game_SetActiveScene(id);
 	}
 
-	ActorPtr Game::getActor(const char* id) {
-		actor_t* actor = Game_GetActor(id);
-		return ActorPtr(actor);
+	Actor* Game::getActor(const char* id) {
+		if (actor_t* actor = Game_GetActor(id)) {
+			Actor* a = Actor::getFromCache(actor);
+			if (a) {
+				return a;
+			}
+			return Actor::addToCache(actor);
+		}
+		return nullptr;
 	}
 
 	bool Game::isKeyPressed(int key) {
