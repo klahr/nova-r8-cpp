@@ -54,7 +54,7 @@ int main() {
 ```
 
 ## References
-Refer to the [Nova R8][nova-r8] project for comprehensive references.
+Refer to the [Nova r8][nova-r8] project for comprehensive references.
 ### Types
 #### `class nova::Game`
 #### `class nova::Actor`
