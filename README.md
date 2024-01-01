@@ -1,1 +1,69 @@
-# Nova r8 C++ Bindings
+# Nova r8 C++ bindings
+
+## Table of Contents
+- [Description](#description)
+- [Install](#install)
+- [Uninstall](#uninstall)
+- [Usage](#usage)
+- [References](#references)
+- [Maintainers](#maintainers)
+- [Contributing](#contributing)
+
+## Description
+This library comprises C++ bindings for the [Nova r8][nova-r8] game engine.
+
+## Install
+1. Adhere to the installation guidelines for installing the essential [Nova R8][nova-r8] library.
+2. Clone this repository and compile it using CMake.
+```bash
+$ git clone git@git.sr.ht:~klahr/nova-r8-cpp
+$ mkdir -p nova-r8-cpp/build
+$ cd nova-r8-cpp/build
+$ cmake ..
+$ make
+$ sudo make install
+```
+
+## Uninstall
+1. Execute the following command to thoroughly uninstall this library along with its associated header files.
+```bash
+$ cd nova-r8-cpp/build
+$ sudo make uninstall
+```
+
+## Usage
+Create a new directory with a file named `main.cc`.
+```bash
+$ mkdir my-game
+$ cd my-game
+$ touch main.cc
+```
+Add the following content to the `main.cc` file to instantiate a blank window.
+```cpp
+#include <nova-cpp/game.h>
+using namespace nova;
+
+int main() {
+	Game g;
+
+	while (g.run()) {
+	}
+
+	return 0;
+}
+```
+
+## References
+Refer to the [Nova R8][nova-r8] project for comprehensive references.
+### Types
+#### `class nova::Game`
+#### `class nova::Actor`
+#### `class nova::Vec2`
+
+## Maintainers
+[~klahr](https://sr.ht/~klahr)
+
+## Contributing
+We enthusiastically encourage and welcome contributions.
+
+[nova-r8]: https://git.sr.ht/~klahr/nova-r8

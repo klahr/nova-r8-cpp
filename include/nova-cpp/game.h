@@ -14,9 +14,9 @@ namespace nova {
 		~Game();
 
 		bool run();
-		bool loadResources(const char *filename);
-		void setActiveScene(const char *id);
-		Actor* getActor(const char *id);
+		bool loadResources(const char* filename);
+		void setActiveScene(const char* id);
+		Actor* getActor(const char* id);
 		bool isKeyPressed(int key);
 		float getFrameDeltaTime();
 		Vec2 getVirtualWindowSize();
