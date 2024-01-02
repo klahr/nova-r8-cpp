@@ -13,7 +13,7 @@
 This library comprises C++ bindings for the [Nova r8][nova-r8] game engine.
 
 ## Install
-1. Adhere to the installation guidelines for installing the essential [Nova R8][nova-r8] library.
+1. Adhere to the installation guidelines for installing the essential [Nova r8][nova-r8] library.
 2. Clone this repository and compile it using CMake.
 ```bash
 $ git clone git@git.sr.ht:~klahr/nova-r8-cpp
