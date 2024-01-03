@@ -54,4 +54,8 @@ namespace nova {
 		sActorCache.push_back(Actor(actor));
 		return &sActorCache.back();
 	}
+
+	void Actor::playAnimationClip(const char* id, bool mirrored) {
+		Actor_PlayAnimationClip(static_cast<actor_t*>(mActor), id, mirrored ? 1 : 0);
+	}
 }
