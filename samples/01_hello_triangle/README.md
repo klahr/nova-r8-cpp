@@ -46,6 +46,7 @@ Instantiate the `Game` class and call `run()` on it.
 The code structure should look like this:
 ```c
 #include <nova-cpp/game.h>
+using namespace nova;
 
 int main() {
 	Game g;
@@ -142,6 +143,7 @@ To render the triangle, create a `scene` with an `actor`. Add the following sect
 Specify the location of the resource definitions and the scene to load in `main.cc`:
 ```c
 #include <nova-cpp/game.h>
+using namespace nova;
 
 int main() {
 	Game g;
