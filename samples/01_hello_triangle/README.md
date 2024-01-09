@@ -44,7 +44,7 @@ $ clang++ -o tutorial -lnova-r8-cpp main.cc
 Instantiate the `Game` class and call `run()` on it.
 
 The code structure should look like this:
-```c
+```cpp
 #include <nova-cpp/game.h>
 using namespace nova;
 
@@ -141,7 +141,7 @@ To render the triangle, create a `scene` with an `actor`. Add the following sect
 
 ### 5. Loading the Scene
 Specify the location of the resource definitions and the scene to load in `main.cc`:
-```c
+```cpp
 #include <nova-cpp/game.h>
 using namespace nova;
 
