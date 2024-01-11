@@ -38,7 +38,7 @@ namespace nova {
 		return nullptr;
 	}
 
-	bool Game::isKeyPressed(int key) {
+	bool Game::isKeyPressed(Key key) {
 		return Game_IsKeyPressed(key) != 0;
 	}
 

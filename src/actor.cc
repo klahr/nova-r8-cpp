@@ -58,4 +58,8 @@ namespace nova {
 	void Actor::playAnimationClip(const char* id, bool mirrored) {
 		Actor_PlayAnimationClip(static_cast<actor_t*>(mActor), id, mirrored ? 1 : 0);
 	}
+
+	void Actor::rotate(float angle) {
+		Actor_Rotate(static_cast<actor_t*>(mActor), angle);
+	}
 }

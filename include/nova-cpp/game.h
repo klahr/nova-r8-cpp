@@ -5,6 +5,7 @@
 
 #include <nova-cpp/actor.h>
 #include <nova-cpp/vec2.h>
+#include <nova-cpp/keys.h>
 
 namespace nova {
 	class Game
@@ -17,7 +18,7 @@ namespace nova {
 		bool loadResources(const char* filename);
 		void setActiveScene(const char* id);
 		Actor* getActor(const char* id);
-		bool isKeyPressed(int key);
+		bool isKeyPressed(Key key);
 		float getFrameDeltaTime();
 		Vec2 getVirtualWindowSize();
 	};

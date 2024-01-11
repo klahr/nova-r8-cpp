@@ -1,8 +1,8 @@
 CC = clang++
-CFLAGS = -o hello_triangle -lnova-r8-cpp
+CFLAGS = -o tutorial -lnova-r8-cpp
 
 all: main.cc
 	$(CC) $(CFLAGS) $^
 
 clean:
-	rm -f hello_triangle
+	rm -f tutorial

@@ -20,6 +20,7 @@ namespace nova {
 		void setPosition(float x, float y);
 		Vec2 getSize();
 		void playAnimationClip(const char* id, bool mirrored);
+		void rotate(float angle);
 
 		bool operator == (const Actor& a) const {
 			return a.mActor == mActor;

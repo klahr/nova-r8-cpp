@@ -157,6 +157,10 @@ int main() {
 }
 ```
 Build and run the code to observe the triangle rendered on the screen.
+```bash
+$ clang++ -o tutorial -lnova-r8-cpp main.cc
+$ ./tutorial
+```
 
 ## Summary
 This tutorial introduced the essential steps to create an empty window, define a material, attach it to an actor in a scene, and render a triangle.
