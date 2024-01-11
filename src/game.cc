@@ -49,8 +49,39 @@ namespace nova {
 		return nullptr;
 	}
 
+	Material* Game::getMaterial(const char* id) {
+		if (material_t* material = Game_GetMaterial(id)) {
+			Material* m = Material::getFromCache(material);
+			if (m) {
+				return m;
+			}
+			return Material::addToCache(material);
+		}
+		return nullptr;
+	}
+
+	Scene* Game::getActiveScene() {
+		if (scene_t* scene = Game_GetActiveScene()) {
+			Scene* s = Scene::getFromCache(scene);
+			if (s) {
+				return s;
+			}
+			return Scene::addToCache(scene);
+		}
+		return nullptr;
+	}
+
+	Vec2 Game::getMousePosition() {
+		vec2_t p = Game_GetMousePosition();
+		return Vec2(p.x, p.y);
+	}
+
 	bool Game::isKeyPressed(Key key) {
 		return Game_IsKeyPressed(key) != 0;
+	}
+
+	bool Game::isMousePressed(Button button) {
+		return Game_IsMousePressed(button) != 0;
 	}
 
 	float Game::getFrameDeltaTime() {

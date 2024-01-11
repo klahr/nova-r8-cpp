@@ -14,6 +14,8 @@ add_library(${PROJECT_NAME} SHARED
 	src/actor.cc
 	src/audio.cc
 	src/game.cc
+	src/material.cc
+	src/scene.cc
 	src/vec2.cc
 )
 target_link_libraries(${PROJECT_NAME} PRIVATE -lnova-r8)

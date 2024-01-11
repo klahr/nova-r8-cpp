@@ -4,12 +4,14 @@
 #define NOVA_CPP_ACTOR_H
 
 #include <nova-cpp/vec2.h>
+#include <nova-cpp/material.h>
 #include <list>
 
 namespace nova {
 	class Actor
 	{
 		friend class Game;
+		friend class Scene;
 
 	public:
 		explicit Actor(const char* id = "");
@@ -18,6 +20,7 @@ namespace nova {
 		void translate(float x, float y);
 		Vec2 getPosition();
 		void setPosition(float x, float y);
+		void setSprite(Material* material, float width, float height);
 		Vec2 getSize();
 		void playAnimationClip(const char* id, bool mirrored);
 		void rotate(float angle);

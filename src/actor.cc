@@ -32,6 +32,10 @@ namespace nova {
 		Actor_SetPosition(static_cast<actor_t*>(mActor), x, y);
 	}
 
+	void Actor::setSprite(Material* material, float width, float height) {
+		Actor_SetSprite(static_cast<actor_t*>(mActor), static_cast<material_t*>(material->mMaterial), width, height);
+	}
+
 	Vec2 Actor::getSize() {
 		return Vec2(static_cast<actor_t*>(mActor)->size.x, static_cast<actor_t*>(mActor)->size.y);
 	}

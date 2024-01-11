@@ -32,7 +32,7 @@ The primary goal is to define audio in the `resources.json` file and subsequentl
 Similar to the actor, we obtain a pointer to the audio by calling `Game::getAudio("Gunshot")`. Subsequently, we use `Audio::play()` to play the sound. The sound is triggered every time the `p` key is pressed.
 
 The code structure is as follows:
-```c
+```cpp
 #include <nova-cpp/game.h>
 using namespace nova;
 

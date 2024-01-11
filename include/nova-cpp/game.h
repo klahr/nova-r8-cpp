@@ -5,8 +5,11 @@
 
 #include <nova-cpp/actor.h>
 #include <nova-cpp/audio.h>
+#include <nova-cpp/material.h>
+#include <nova-cpp/scene.h>
 #include <nova-cpp/vec2.h>
 #include <nova-cpp/keys.h>
+#include <nova-cpp/buttons.h>
 
 namespace nova {
 	class Game
@@ -20,7 +23,11 @@ namespace nova {
 		void setActiveScene(const char* id);
 		Actor* getActor(const char* id);
 		Audio* getAudio(const char* id);
+		Material* getMaterial(const char* id);
+		Scene* getActiveScene();
+		Vec2 getMousePosition();
 		bool isKeyPressed(Key key);
+		bool isMousePressed(Button button);
 		float getFrameDeltaTime();
 		Vec2 getVirtualWindowSize();
 	};

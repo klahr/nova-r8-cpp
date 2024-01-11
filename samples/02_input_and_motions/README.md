@@ -19,7 +19,7 @@ The goal is to make the triangle on the screen perform a complete rotation every
 ## Implementation
 ### 1. Detect Keypress
 During each update, the code checks if the `r` key is pressed.
-```c
+```cpp
 #include <nova-cpp/game.h>
 using namespace nova;
 
