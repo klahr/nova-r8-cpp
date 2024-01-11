@@ -38,6 +38,17 @@ namespace nova {
 		return nullptr;
 	}
 
+	Audio* Game::getAudio(const char* id) {
+		if (audio_t* audio = Game_GetAudio(id)) {
+			Audio* a = Audio::getFromCache(audio);
+			if (a) {
+				return a;
+			}
+			return Audio::addToCache(audio);
+		}
+		return nullptr;
+	}
+
 	bool Game::isKeyPressed(Key key) {
 		return Game_IsKeyPressed(key) != 0;
 	}
