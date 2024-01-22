@@ -35,14 +35,13 @@ int main() {
 
 	return 0;
 }
-
 ```
 
 ### 2. Spin the Triangle
 To initiate the rotation, the actor representing the triangle needs to be retrieved using the `Game::getActor()` function and passing its `id`. In the code block checking if the `r` key is pressed, the rotation call is added. The delta-time between the current update and the last is fetched, and this time is multiplied by `360` to ensure the triangle completes one turn every second.
 
 The code structure is as follows:
-```c
+```cpp
 #include <nova-cpp/game.h>
 using namespace nova;
 
@@ -62,7 +61,6 @@ int main() {
 
 	return 0;
 }
-
 ```
 Build and run the code to observe the spinng triangle rendered on the screen.
 ```bash
