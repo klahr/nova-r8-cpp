@@ -12,7 +12,7 @@ tasks:
   - build_nova-r8: |
       mkdir -p nova-r8/build
       cd nova-r8/build
-      cmake ..
+      cmake -DNOVA_USE_FFI=1 ..
       make
       sudo make install
       cd -
@@ -23,3 +23,7 @@ tasks:
       make
       sudo make install
       cd -
+  - check_compatibility: |
+      cd nova-r8-cpp/tests/ffi
+      make
+      ./compatibility
