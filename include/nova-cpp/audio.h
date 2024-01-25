@@ -11,6 +11,7 @@ namespace nova {
 		friend class Game;
 
 	public:
+		Audio(int channels, int samples, int sampleRate, short* data);
 		~Audio();
 
 		void play();

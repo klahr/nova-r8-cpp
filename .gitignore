@@ -3,3 +3,4 @@ lib
 CMakeLists.txt.user
 .vscode/
 tutorial
+tests/ffi/compatibility

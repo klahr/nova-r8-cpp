@@ -71,6 +71,17 @@ namespace nova {
 		return nullptr;
 	}
 
+	Animation* Game::getAnimation(const char* id) {
+		if (animation_t* animation = Game_GetAnimation(id)) {
+			Animation* a = Animation::getFromCache(animation);
+			if (a) {
+				return a;
+			}
+			return Animation::addToCache(animation);
+		}
+		return nullptr;
+	}
+
 	Vec2 Game::getMousePosition() {
 		vec2_t p = Game_GetMousePosition();
 		return Vec2(p.x, p.y);
@@ -91,5 +102,19 @@ namespace nova {
 	Vec2 Game::getVirtualWindowSize() {
 		vec2_t r = Game_GetVirtualWindowSize();
 		return Vec2(r.x, r.y);
+	}
+
+	void Game::setVirtualWindowSize(float w, float h) {
+		Game_SetVirtualWindowSize(w, h);
+	}
+
+	Vec2 Game::getWindowSize() {
+		vec2_t s = Game_GetWindowSize();
+		return Vec2(s.x, s.y);
+	}
+
+	Vec2 Game::getScreenResolution() {
+		vec2_t s = Game_GetScreenResolution();
+		return Vec2(s.x, s.y);
 	}
 }

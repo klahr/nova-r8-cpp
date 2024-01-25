@@ -13,9 +13,11 @@ namespace nova {
 		friend class Actor;
 
 	public:
+		Scene();
 		~Scene();
 
 		void addActor(Actor* actor);
+		void removeActor(Actor* actor);
 
 	private:
 		Scene(void* scene);

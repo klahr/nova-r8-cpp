@@ -5,6 +5,7 @@
 
 #include <nova-cpp/vec2.h>
 #include <nova-cpp/material.h>
+#include <nova-cpp/animation.h>
 #include <list>
 
 namespace nova {
@@ -19,11 +20,17 @@ namespace nova {
 
 		void translate(float x, float y);
 		Vec2 getPosition();
+		Vec2 getWorldPosition();
 		void setPosition(float x, float y);
 		void setSprite(Material* material, float width, float height);
 		Vec2 getSize();
 		void playAnimationClip(const char* id, bool mirrored);
 		void rotate(float angle);
+		void attachChild(Actor* a);
+		void detachChild(Actor* a);
+		Actor* getParent();
+		Actor* find(const char* id);
+		void setAnimation(Animation* a);
 
 		bool operator == (const Actor& a) const {
 			return a.mActor == mActor;

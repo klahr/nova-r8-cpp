@@ -6,6 +6,11 @@
 namespace nova {
 	std::list<Scene> Scene::sSceneCache;
 
+	Scene::Scene()
+		: mScene(nullptr)
+		, mShared(false)
+	{}
+
 	Scene::~Scene() {
 		if (!mShared) {
 			delete static_cast<scene_t*>(mScene);
@@ -17,9 +22,22 @@ namespace nova {
 	}
 
 	void Scene::addActor(Actor* actor) {
-		Scene_AddActor(static_cast<scene_t*>(mScene), static_cast<actor_t*>(actor->mActor));
-		mActors.push_back(actor);
-		actor->mShared = true;
+		actor_t* a = nullptr;
+		if (actor != nullptr) {
+			a = static_cast<actor_t*>(actor->mActor);
+			mActors.push_back(actor);
+			actor->mShared = true;
+		}
+		Scene_AddActor(static_cast<scene_t*>(mScene), a);
+	}
+
+	void Scene::removeActor(Actor* actor) {
+		actor_t* a = nullptr;
+		if (actor != nullptr) {
+			a = static_cast<actor_t*>(actor->mActor);
+			mActors.remove(actor);
+		}
+		Scene_RemoveActor(static_cast<scene_t*>(mScene), a);
 	}
 
 	Scene::Scene(void* scene)

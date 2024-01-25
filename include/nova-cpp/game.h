@@ -10,6 +10,7 @@
 #include <nova-cpp/vec2.h>
 #include <nova-cpp/keys.h>
 #include <nova-cpp/buttons.h>
+#include <nova-cpp/animation.h>
 
 namespace nova {
 	class Game
@@ -25,11 +26,15 @@ namespace nova {
 		Audio* getAudio(const char* id);
 		Material* getMaterial(const char* id);
 		Scene* getActiveScene();
+		Animation* getAnimation(const char* id);
 		Vec2 getMousePosition();
 		bool isKeyPressed(Key key);
 		bool isMousePressed(Button button);
 		float getFrameDeltaTime();
 		Vec2 getVirtualWindowSize();
+		void setVirtualWindowSize(float w, float h);
+		Vec2 getWindowSize();
+		Vec2 getScreenResolution();
 	};
 }
 
