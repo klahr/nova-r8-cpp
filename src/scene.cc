@@ -7,12 +7,15 @@ namespace nova {
 	std::list<Scene> Scene::sSceneCache;
 
 	Scene::Scene()
-		: mScene(nullptr)
-		, mShared(false)
-	{}
+		: mShared(false)
+	{
+		mScene = new scene_t;
+		Scene_Init(static_cast<scene_t*>(mScene));
+	}
 
 	Scene::~Scene() {
 		if (!mShared) {
+			Scene_Shutdown(static_cast<scene_t*>(mScene));
 			delete static_cast<scene_t*>(mScene);
 		}
 		for (auto& itr : mActors) {
