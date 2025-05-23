@@ -2,8 +2,6 @@
 
 #include <nova-cpp/game.h>
 #include <nova/game.h>
-#include <cstdlib>
-#include <list>
 
 namespace nova {
 	Game::Game() {
@@ -116,5 +114,9 @@ namespace nova {
 	Vec2 Game::getScreenResolution() {
 		vec2_t s = Game_GetScreenResolution();
 		return Vec2(s.x, s.y);
+	}
+
+	void Game::setWindowTitle(const char* title) {
+		Game_SetWindowTitle(title);
 	}
 }

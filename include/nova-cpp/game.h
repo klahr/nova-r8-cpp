@@ -35,6 +35,7 @@ namespace nova {
 		void setVirtualWindowSize(float w, float h);
 		Vec2 getWindowSize();
 		Vec2 getScreenResolution();
+		void setWindowTitle(const char* title);
 	};
 }
 
