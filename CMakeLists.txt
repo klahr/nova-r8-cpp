@@ -16,7 +16,6 @@ add_library(${PROJECT_NAME} SHARED
 	src/audio.cc
 	src/game.cc
 	src/material.cc
-	src/mat4.cc
 	src/scene.cc
 	src/vec2.cc
 )
